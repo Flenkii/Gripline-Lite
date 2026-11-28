@@ -77,16 +77,3 @@ changed, nothing is downloaded. When it opens, the installer only asks GitHub wh
 - Gripline Lite by Flenkii, GPL-3.0-or-later (see [LICENSE](LICENSE)).
 - Forza Horizon is a trademark of Microsoft. You need your own copy of the game.
 
----
-
-## Deutsch (kurz)
-
-**Gripline Lite** bringt Lenkrad 1:1 (900°), Hände ausblenden, Dashboard Cam, Walking (aussteigen mit F)
-einstellbaren Verkehr sowie Tageszeit und Zeitablauf in Forza Horizon 1: ReImagined. Alles live im Spiel mit **F6**.
-
-1. Spiel schließen, **`Gripline Lite Installer 1.1.exe`** starten (bei der Windows-Warnung: Weitere Informationen › Trotzdem ausführen), **Installieren**.
-2. ReImagined-Launcher: **Setup › Build › Rebuild**.
-3. Im Spiel **F6** drücken.
-
-Nach jedem ReImagined-Update den Installer noch einmal starten und Rebuild drücken.
-Entfernen: Installer › **Entfernen**, dann Rebuild.
